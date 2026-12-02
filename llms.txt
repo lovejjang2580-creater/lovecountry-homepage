@@ -31,6 +31,7 @@
 
 ## 블로그 주제
 
+- [손뜨개는 혼자 하는 취미로 어떻게 시작하면 좋을까요?](https://lovecountry-homepage.vercel.app/story/starting-crochet-alone.html): 혼자 손뜨개를 시작할 때 작품과 구성, 안내를 확인하는 방법
 - [뜨개질 DIY 키트는 초보자도 할 수 있나요?](https://lovecountry-homepage.vercel.app/story/beginner-diy-knitting-kit.html): 초보자가 작은 작품, 재료 구성, 안내 방식을 확인해 첫 DIY 키트를 고르는 방법
 - 단체 수업용 뜨개 패키지 선택법
 - 뜨개 초보자에게 적합한 첫 작품
