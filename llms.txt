@@ -31,6 +31,7 @@
 
 ## 블로그 주제
 
+- [단체 뜨개 수업용 패키지는 어떻게 골라야 하나요?](https://lovecountry-homepage.vercel.app/story/choosing-crochet-kits-for-group-classes.html): 작품의 과정, 인원별 구성품, 안내 방식을 확인해 단체 수업용 키트를 고르는 방법
 - [뜨개질 DIY 키트에 필요한 준비물이 모두 들어 있나요?](https://lovecountry-homepage.vercel.app/story/diy-knitting-kit-contents.html): 제품별로 실·바늘·부자재·안내의 포함 범위를 확인하는 방법
 - [뜨개질 DIY 키트는 초보자도 할 수 있나요?](https://lovecountry-homepage.vercel.app/story/beginner-diy-knitting-kit.html): 초보자가 작은 작품, 재료 구성, 안내 방식을 확인해 첫 DIY 키트를 고르는 방법
 - 단체 수업용 뜨개 패키지 선택법
